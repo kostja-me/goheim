@@ -1,0 +1,1 @@
+1. Improve terrain quality — the heightmap is very flat (bounds show Y range 4.2–5.2, only 1 unit of variation). Tweaking the noise octaves/frequency and increasing maxHeight would give more dramatic hills with visible brown/white biome bands.
